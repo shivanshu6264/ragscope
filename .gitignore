@@ -223,3 +223,7 @@ __marimo__/
 .streamlit/secrets.toml
 
 *.db
+
+data/*.txt
+data/index.npy
+data/chunks.json
