@@ -2,15 +2,19 @@ import os
 import time
 from dotenv import load_dotenv
 from google import genai
-from google.genai import errors
+from google.genai import errors, types
 
 load_dotenv()  # reads GEMINI_API_KEY from your .env file
 
-MODEL = "gemini-3.6-flash"
+MODEL = "gemini-3.5-flash-lite"
 
-client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
-
-
+client = genai.Client(
+    api_key=os.getenv("GEMINI_API_KEY"),
+    http_options=types.HttpOptions(
+        timeout=60_000,  # milliseconds: give up on a single call after 60 seconds
+        retry_options=types.HttpRetryOptions(attempts=1),  # 1 = no hidden SDK retries
+    ),
+)
 def ask_llm(prompt: str, max_retries: int = 4) -> dict:
     start = time.perf_counter()
     retries = 0
@@ -19,7 +23,7 @@ def ask_llm(prompt: str, max_retries: int = 4) -> dict:
             response = client.models.generate_content(model=MODEL, contents=prompt)
             break
         except (errors.ServerError, errors.ClientError) as e:
-            temporary = e.code in (429, 503)
+            temporary = e.code in (429, 503, 504)
             if not temporary or retries >= max_retries:
                 raise
             retries += 1
@@ -39,4 +43,6 @@ def ask_llm(prompt: str, max_retries: int = 4) -> dict:
 
 
 if __name__ == "__main__":
-    print(ask_llm("Say hello in one sentence."))
+    for i in range(5):
+        result = ask_llm("Say hello in one sentence.")
+        print(i + 1, result["latency_ms"], "ms | retries:", result["retries"])

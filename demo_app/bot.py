@@ -1,3 +1,4 @@
+from sdk.tracer import trace
 from demo_app.llm import ask_llm
 from demo_app.rag import load_or_build_index, retrieve
 
@@ -12,7 +13,7 @@ Answer:"""
 
 chunks, vecs = load_or_build_index()
 
-
+@trace("rag_answer")
 def answer(question: str, k: int = 4) -> dict:
     hits = retrieve(question, chunks, vecs, k=k)
     context = "\n\n".join(text for text, _ in hits)
