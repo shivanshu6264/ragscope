@@ -42,7 +42,7 @@ def embed(texts: list[str]) -> np.ndarray:
                 else:
                     raise
         vectors.extend(item.values for item in response.embeddings)
-        print(f"embedded {min(i + 50, len(texts))}/{len(texts)}")
+       
     return np.array(vectors)
 def cosine_similarity(query_vec: np.ndarray, matrix: np.ndarray) -> np.ndarray:
     dots = matrix @ query_vec
@@ -79,4 +79,3 @@ if __name__ == "__main__":
         for text, score in retrieve(q, chunks, vecs):
             print("  ", round(score, 3), text[:120].replace("\n", " "))
         print()
-        
