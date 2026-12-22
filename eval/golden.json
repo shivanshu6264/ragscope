@@ -1,0 +1,233 @@
+[
+  {
+    "id": "q1",
+    "question": "What is the trade-off involved in determining chunk size?",
+    "reference_answer": "Chunk size involves a trade-off between focused retrieval and contextual completeness. Smaller chunks can isolate relevant information while omitting necessary context, whereas larger chunks retain more context but may include irrelevant material and consume more of the language model's input budget.",
+    "source_chunk_index": 327,
+    "answerable": true
+  },
+  {
+    "id": "q2",
+    "question": "What are the two common types of pooling used in neural networks?",
+    "reference_answer": "The two common types of pooling in popular use are max pooling and average pooling. Max pooling uses the maximum value of each local cluster of neurons in the feature map.",
+    "source_chunk_index": 57,
+    "answerable": true
+  },
+  {
+    "id": "q3",
+    "question": "How is the derivative of the cost function expressed in terms of derivatives between layers?",
+    "reference_answer": "It is expressed as a product of derivatives between each layer from right to left, or \"backwards,\" with the gradient of the weights between each layer being a simple modification of the partial products known as the backwards propagated error.",
+    "source_chunk_index": 12,
+    "answerable": true
+  },
+  {
+    "id": "q4",
+    "question": "When did Google transition its translation service to neural machine translation (NMT)?",
+    "reference_answer": "Google transitioned its translation service to neural machine translation in 2016, replacing statistical phrase-based models with deep recurrent neural networks.",
+    "source_chunk_index": 140,
+    "answerable": true
+  },
+  {
+    "id": "q5",
+    "question": "What is the name of the method used for unconstrained smooth convex problems when ∇f is Lipschitz and f is not assumed to be strongly convex?",
+    "reference_answer": "For unconstrained smooth problems, the method is called the fast gradient method (FGM) or the accelerated gradient method (AGM).",
+    "source_chunk_index": 125,
+    "answerable": true
+  },
+  {
+    "id": "q6",
+    "question": "Why are conjugate gradient or preconditioning methods preferred over standard gradient descent paths?",
+    "reference_answer": "The orthogonality of residuals forces each new direction to undo the overshoot from the previous step, resulting in an inefficient zigzag path toward the solution.",
+    "source_chunk_index": 114,
+    "answerable": true
+  },
+  {
+    "id": "q7",
+    "question": "What is the purpose of downsampling and competitive inhibition in a neocognitron?",
+    "reference_answer": "They help to classify features and objects in visual scenes even when the objects are shifted.",
+    "source_chunk_index": 71,
+    "answerable": true
+  },
+  {
+    "id": "q8",
+    "question": "What types of layers typically follow the convolutional layer in a convolutional neural network?",
+    "reference_answer": "Convolutional layers are followed by other layers such as pooling layers, fully connected layers, and normalization layers.",
+    "source_chunk_index": 52,
+    "answerable": true
+  },
+  {
+    "id": "q9",
+    "question": "What is a common consequence in regression analysis when there are $p$ variables for $p$ data points?",
+    "reference_answer": "In regression analysis, overfitting occurs frequently, and as an extreme example, the fitted line can go exactly through every point when there are $p$ variables and $p$ data points.",
+    "source_chunk_index": 279,
+    "answerable": true
+  },
+  {
+    "id": "q10",
+    "question": "What is benign overfitting?",
+    "reference_answer": "Benign overfitting is a phenomenon where a statistical model generalizes well to unseen data despite being fit perfectly on noisy training data, achieving perfect predictive accuracy on the training set.",
+    "source_chunk_index": 302,
+    "answerable": true
+  },
+  {
+    "id": "q11",
+    "question": "What is self-supervised learning?",
+    "reference_answer": "Self-supervised learning is a special type of unsupervised learning that involves training a model by generating the supervisory signal from the data itself.",
+    "source_chunk_index": 216,
+    "answerable": true
+  },
+  {
+    "id": "q12",
+    "question": "How is the error at level l defined in terms of gradients?",
+    "reference_answer": "The error at level l is interpreted as the gradient of the input values at level l, represented mathematically as a vector where each component is interpreted as the cost attributable to the value of that node.",
+    "source_chunk_index": 16,
+    "answerable": true
+  },
+  {
+    "id": "q13",
+    "question": "What is the process of backpropagation essentially comprised of?",
+    "reference_answer": "Backpropagation consists essentially of evaluating a specific mathematical expression from right to left, or multiplying the previous expression for the derivative from left to right, while computing the gradient at each layer on the way. There is also an added step because the gradient of the weights involves an extra multiplication rather than just being a subexpression.",
+    "source_chunk_index": 15,
+    "answerable": true
+  },
+  {
+    "id": "q14",
+    "question": "What are some applications of convolutional neural networks?",
+    "reference_answer": "Some applications of CNNs include image and video recognition, recommender systems, image classification, image segmentation, medical image analysis, natural language processing, brain-computer interfaces, and financial time series.",
+    "source_chunk_index": 47,
+    "answerable": true
+  },
+  {
+    "id": "q15",
+    "question": "What is one of the most popular alternatives to using gradient descent for solving linear equations?",
+    "reference_answer": "The conjugate gradient method is one of the most popular alternatives for solving linear equations.",
+    "source_chunk_index": 111,
+    "answerable": true
+  },
+  {
+    "id": "q16",
+    "question": "Under what condition is the magnitude of the inner product of two vectors maximized?",
+    "reference_answer": "The magnitude of the inner product of two vectors of any dimension is maximized when they are colinear.",
+    "source_chunk_index": 119,
+    "answerable": true
+  },
+  {
+    "id": "q17",
+    "question": "What type of generative models eclipsed GANs in generative modeling starting in 2015?",
+    "reference_answer": "Diffusion models eclipsed GANs in generative modeling starting in 2015, with systems such as DALL·E 2 and Stable Diffusion emerging in 2022.",
+    "source_chunk_index": 258,
+    "answerable": true
+  },
+  {
+    "id": "q18",
+    "question": "How does Retrieval-Augmented Generation (RAG) improve large language model performance?",
+    "reference_answer": "RAG blends the LLM process with a web search or document look-up process to help the model stick to the facts. This method reduces AI hallucinations, such as chatbots describing nonexistent policies or recommending fake legal cases.",
+    "source_chunk_index": 308,
+    "answerable": true
+  },
+  {
+    "id": "q19",
+    "question": "What must be cached for use during the backwards pass in backpropagation?",
+    "reference_answer": "The activation of each hidden layer and the derivatives evaluated at zl must be cached for use during the backwards pass.",
+    "source_chunk_index": 13,
+    "answerable": true
+  },
+  {
+    "id": "q20",
+    "question": "Why does a model that uses the date and time of purchase to predict other attributes fail to generalize to new data?",
+    "reference_answer": "Such a model fails to generalize because those past times will never occur again.",
+    "source_chunk_index": 287,
+    "answerable": true
+  },
+  {
+    "id": "q21",
+    "question": "What are the consequences of choosing a step size that is either too small or too large in this context?",
+    "reference_answer": "A step size that is too small would slow convergence, while a step size that is too large would lead to overshoot and divergence.",
+    "source_chunk_index": 101,
+    "answerable": true
+  },
+  {
+    "id": "q22",
+    "question": "Why do RAG systems sometimes produce misleading responses that merge outdated and updated information?",
+    "reference_answer": "According to the MIT Technology Review, these issues occur because RAG systems may misinterpret the data they retrieve.",
+    "source_chunk_index": 332,
+    "answerable": true
+  },
+  {
+    "id": "q23",
+    "question": "What are the central applications of unsupervised machine learning?",
+    "reference_answer": "The central applications of unsupervised machine learning include clustering, dimensionality reduction, and density estimation.",
+    "source_chunk_index": 214,
+    "answerable": true
+  },
+  {
+    "id": "q24",
+    "question": "In the steepest descent method applied to solving Ax = b where A is symmetric positive-definite, what is the relationship between the residual vectors across iterations?",
+    "reference_answer": "The residual vectors r_k = b - A x_k are orthogonal across iterations, meaning their inner product across consecutive steps is zero.",
+    "source_chunk_index": 112,
+    "answerable": true
+  },
+  {
+    "id": "q25",
+    "question": "What is the simplest kind of feedforward neural network (FNN)?",
+    "reference_answer": "The simplest kind of feedforward neural network (FNN) is a linear network, which consists of a single layer.",
+    "source_chunk_index": 229,
+    "answerable": true
+  },
+  {
+    "id": "q26",
+    "question": "How do ensemble methods help reduce underfitting?",
+    "reference_answer": "Ensemble methods combine multiple models to work together, which helps capture the underlying patterns in the data and creates a more accurate prediction.",
+    "source_chunk_index": 301,
+    "answerable": true
+  },
+  {
+    "id": "q27",
+    "question": "When did the academic and research usage of BERT begin to decline?",
+    "reference_answer": "Academic and research usage of BERT began to decline in 2023. This followed rapid improvements in the abilities of decoder-only models, such as GPT, to solve tasks via prompting.",
+    "source_chunk_index": 142,
+    "answerable": true
+  },
+  {
+    "id": "q28",
+    "question": "What is the typical loss function used for regression in neural networks?",
+    "reference_answer": "For regression, the loss function or cost function is usually squared error loss (SEL).",
+    "source_chunk_index": 3,
+    "answerable": true
+  },
+  {
+    "id": "q29",
+    "question": "Who won the 2018 football World Cup?",
+    "reference_answer": "I don't know based on the provided documents.",
+    "source_chunk_index": null,
+    "answerable": false
+  },
+  {
+    "id": "q30",
+    "question": "What is the capital of Australia?",
+    "reference_answer": "I don't know based on the provided documents.",
+    "source_chunk_index": null,
+    "answerable": false
+  },
+  {
+    "id": "q31",
+    "question": "How do I bake sourdough bread?",
+    "reference_answer": "I don't know based on the provided documents.",
+    "source_chunk_index": null,
+    "answerable": false
+  },
+  {
+    "id": "q32",
+    "question": "What is the boiling point of ethanol?",
+    "reference_answer": "I don't know based on the provided documents.",
+    "source_chunk_index": null,
+    "answerable": false
+  },
+  {
+    "id": "q33",
+    "question": "Who wrote the novel Pride and Prejudice?",
+    "reference_answer": "I don't know based on the provided documents.",
+    "source_chunk_index": null,
+    "answerable": false
+  }
+]
