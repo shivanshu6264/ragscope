@@ -1,0 +1,138 @@
+[
+  {
+    "id": "q17_good",
+    "label": true,
+    "predicted": true,
+    "score": 1.0,
+    "reason": "Both diffusion models and the year 2015 are explicitly mentioned in the context.",
+    "answer": "Diffusion models (2015)"
+  },
+  {
+    "id": "q8_good",
+    "label": true,
+    "predicted": true,
+    "score": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "answer": "Based on the provided context, the convolutional layer is followed by other layers such as pooling layers, fully connected layers, and normalization layers."
+  },
+  {
+    "id": "q19_good",
+    "label": true,
+    "predicted": true,
+    "score": 1.0,
+    "reason": "All factual claims made in the answer are directly supported by the context.",
+    "answer": "Based on the provided context, the activation $a^l$ as well as the derivatives $(f^l)'$ (evaluated at $z^l$) must be cached for use during the backwards pass."
+  },
+  {
+    "id": "q2_good",
+    "label": true,
+    "predicted": true,
+    "score": 1.0,
+    "reason": "Both types of pooling mentioned in the answer are explicitly supported by the context.",
+    "answer": "Based on the provided context, the two common types of pooling are max pooling and average pooling."
+  },
+  {
+    "id": "q5_good",
+    "label": true,
+    "predicted": true,
+    "score": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "answer": "Based on the provided context, the method is called the fast gradient method (FGM) or the accelerated gradient method (AGM)."
+  },
+  {
+    "id": "q7_good",
+    "label": true,
+    "predicted": true,
+    "score": 1.0,
+    "reason": "The claim is directly supported by the text.",
+    "answer": "Based on the provided context, the purpose of downsampling and competitive inhibition is to help to classify features and objects in visual scenes even when the objects are shifted."
+  },
+  {
+    "id": "q7_bad",
+    "label": false,
+    "predicted": false,
+    "score": 0.67,
+    "reason": "The claim about improving computational efficiency is not supported by the context.",
+    "answer": "Based on the provided context, the purpose of downsampling and competitive inhibition is to help to classify features and objects in visual scenes even when the objects are shifted, which significantly improves the model's computational efficiency during processing."
+  },
+  {
+    "id": "q10_good",
+    "label": true,
+    "predicted": true,
+    "score": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "answer": "Benign overfitting describes the phenomenon of a statistical model that seems to generalize well to unseen data, even when it has been fit perfectly on noisy training data (i.e., obtains perfect predictive accuracy on the training set)."
+  },
+  {
+    "id": "q10_bad",
+    "label": false,
+    "predicted": false,
+    "score": 0.67,
+    "reason": "The claim about classical statistical learning theory considering it counterintuitive is not mentioned in the context.",
+    "answer": "Benign overfitting describes the phenomenon of a statistical model that seems to generalize well to unseen data, even when it has been fit perfectly on noisy training data (i.e., obtains perfect predictive accuracy on the training set), a characteristic that was initially considered counterintuitive by classical statistical learning theory."
+  },
+  {
+    "id": "q16_good",
+    "label": true,
+    "predicted": true,
+    "score": 1.0,
+    "reason": "The claim is directly supported by the first sentence of the context.",
+    "answer": "Based on the provided context, the magnitude of the inner (dot) product of two vectors of any dimension is maximized when they are colinear."
+  },
+  {
+    "id": "q16_bad",
+    "label": false,
+    "predicted": false,
+    "score": 0.67,
+    "reason": "The context does not mention machine learning algorithms.",
+    "answer": "Based on the provided context, the magnitude of the inner (dot) product of two vectors of any dimension is maximized when they are colinear, a geometric property that often simplifies high-dimensional data analysis in machine learning algorithms."
+  },
+  {
+    "id": "q1_good",
+    "label": true,
+    "predicted": true,
+    "score": 1.0,
+    "reason": "All claims about chunk size trade-offs are directly supported by the context.",
+    "answer": "Chunk size involves a trade-off between focused retrieval and contextual completeness. Smaller chunks can isolate relevant information but omit context needed to interpret it, while larger chunks retain more context but may include irrelevant material and consume more of the language model's input budget."
+  },
+  {
+    "id": "q1_bad",
+    "label": false,
+    "predicted": false,
+    "score": 0.67,
+    "reason": "The claim about empirical testing with domain-specific evaluation datasets is not supported by the context.",
+    "answer": "Chunk size involves a trade-off between focused retrieval and contextual completeness. Smaller chunks can isolate relevant information but omit context needed to interpret it, while larger chunks retain more context but may include irrelevant material and consume more of the language model's input budget. Additionally, choosing the optimal chunk size often requires empirical testing with domain-specific evaluation datasets."
+  },
+  {
+    "id": "q15_good",
+    "label": true,
+    "predicted": true,
+    "score": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "answer": "Based on the provided context, the conjugate gradient method is one of the most popular alternatives to using gradient descent for solving linear equations."
+  },
+  {
+    "id": "q22_good",
+    "label": true,
+    "predicted": true,
+    "score": 1.0,
+    "reason": "All factual claims in the answer are directly supported by the context.",
+    "answer": "Based on the provided context, RAG systems sometimes produce misleading responses that merge outdated and updated information because the model may combine details from multiple sources when faced with conflicting information. Additionally, these issues occur because RAG systems may misinterpret the data they retrieve."
+  },
+  {
+    "id": "q26_good",
+    "label": true,
+    "predicted": true,
+    "score": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "answer": "Based on the provided context, ensemble methods help reduce underfitting by combining multiple models to work together to capture the underlying patterns in the data."
+  },
+  {
+    "id": "q26_bad",
+    "label": false,
+    "predicted": false,
+    "score": 0.67,
+    "reason": "The claim about faster training times across distributed computing clusters is not mentioned in the context.",
+    "answer": "Based on the provided context, ensemble methods help reduce underfitting by combining multiple models to work together to capture the underlying patterns in the data, which often leads to faster training times across distributed computing clusters."
+  }
+]
