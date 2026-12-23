@@ -17,7 +17,14 @@
     "latency_ms": 6482,
     "input_tokens": 405,
     "output_tokens": 51,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q2",
@@ -37,7 +44,14 @@
     "latency_ms": 4298,
     "input_tokens": 456,
     "output_tokens": 19,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q5",
@@ -57,7 +71,14 @@
     "latency_ms": 5966,
     "input_tokens": 652,
     "output_tokens": 27,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q7",
@@ -77,7 +98,14 @@
     "latency_ms": 921,
     "input_tokens": 471,
     "output_tokens": 32,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q8",
@@ -97,7 +125,14 @@
     "latency_ms": 6472,
     "input_tokens": 433,
     "output_tokens": 27,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q10",
@@ -117,7 +152,14 @@
     "latency_ms": 7246,
     "input_tokens": 514,
     "output_tokens": 44,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "context_precision": 0.5
   },
   {
     "id": "q11",
@@ -137,7 +179,14 @@
     "latency_ms": 19599,
     "input_tokens": 414,
     "output_tokens": 32,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q13",
@@ -157,7 +206,14 @@
     "latency_ms": 7618,
     "input_tokens": 451,
     "output_tokens": 82,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q15",
@@ -177,7 +233,14 @@
     "latency_ms": 6242,
     "input_tokens": 510,
     "output_tokens": 26,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q16",
@@ -197,7 +260,14 @@
     "latency_ms": 819,
     "input_tokens": 525,
     "output_tokens": 29,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q17",
@@ -217,7 +287,14 @@
     "latency_ms": 6346,
     "input_tokens": 509,
     "output_tokens": 8,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q18",
@@ -237,7 +314,14 @@
     "latency_ms": 20279,
     "input_tokens": 466,
     "output_tokens": 166,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "context_precision": 1.0
   },
   {
     "id": "q19",
@@ -257,7 +341,14 @@
     "latency_ms": 602,
     "input_tokens": 497,
     "output_tokens": 42,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q20",
@@ -277,7 +368,14 @@
     "latency_ms": 20077,
     "input_tokens": 440,
     "output_tokens": 31,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q21",
@@ -297,7 +395,14 @@
     "latency_ms": 6837,
     "input_tokens": 533,
     "output_tokens": 31,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q22",
@@ -317,7 +422,14 @@
     "latency_ms": 3179,
     "input_tokens": 446,
     "output_tokens": 51,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q23",
@@ -337,7 +449,14 @@
     "latency_ms": 6368,
     "input_tokens": 391,
     "output_tokens": 23,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q24",
@@ -357,7 +476,14 @@
     "latency_ms": 595,
     "input_tokens": 566,
     "output_tokens": 38,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "context_precision": 0.5
   },
   {
     "id": "q25",
@@ -377,7 +503,14 @@
     "latency_ms": 10174,
     "input_tokens": 482,
     "output_tokens": 11,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q26",
@@ -397,7 +530,14 @@
     "latency_ms": 797,
     "input_tokens": 450,
     "output_tokens": 28,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q27",
@@ -417,7 +557,14 @@
     "latency_ms": 7043,
     "input_tokens": 538,
     "output_tokens": 16,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "context_precision": 0.25
   },
   {
     "id": "q28",
@@ -437,7 +584,14 @@
     "latency_ms": 7515,
     "input_tokens": 520,
     "output_tokens": 25,
-    "error": null
+    "error": null,
+    "chunk_relevance": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "context_precision": 1.0
   },
   {
     "id": "q29",
