@@ -7,14 +7,14 @@ from eval.judge import judge_faithfulness
 REFUSAL = "i don't know based on the provided documents"
 
 
-def run(version: str) -> None:
+def run(version: str,k: int = 4) -> None:
     with open("eval/golden_reviewed.json", encoding="utf-8") as f:
         golden = json.load(f)
 
     results = []
     for n, item in enumerate(golden, 1):
         try:
-            r = answer(item["question"])
+            r = answer(item["question"], k=k)
             context = "\n\n".join(r["contexts"])
             verdict = judge_faithfulness(context, r["answer"])
             row = {
@@ -55,4 +55,6 @@ def run(version: str) -> None:
 
 
 if __name__ == "__main__":
-    run(sys.argv[1] if len(sys.argv) > 1 else "v1")
+        version = sys.argv[1] if len(sys.argv) > 1 else "v1"
+        k = int(sys.argv[2]) if len(sys.argv) > 2 else 4
+        run(version, k)

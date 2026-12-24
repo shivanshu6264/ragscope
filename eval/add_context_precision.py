@@ -1,5 +1,6 @@
 import json
-
+import sys
+VERSION = sys.argv[1] if len(sys.argv) > 1 else "v1"
 from demo_app.llm import ask_llm
 from eval.judge import parse_json
 
@@ -14,7 +15,7 @@ QUESTION: {question}
 Reply with ONLY JSON like: {{"relevant": [true, false, true, true]}}
 One entry per chunk, in order."""
 
-with open("eval/results_v1.json", encoding="utf-8") as f:
+with open(f"eval/results_{VERSION}.json", encoding="utf-8") as f:
     results = json.load(f)
 
 scored = []
@@ -33,7 +34,7 @@ for row in results:
         row["context_precision"] = None
     print(row["id"], row["context_precision"])
 
-with open("eval/results_v1.json", "w", encoding="utf-8") as f:
+with open(f"eval/results_{VERSION}.json", "w", encoding="utf-8") as f:
     json.dump(results, f, indent=2, ensure_ascii=False)
 
 vals = [r["context_precision"] for r in scored]

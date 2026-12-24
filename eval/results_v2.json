@@ -1,0 +1,598 @@
+[
+  {
+    "id": "q1",
+    "question": "What is the trade-off involved in determining chunk size?",
+    "answerable": true,
+    "reference_answer": "Chunk size involves a trade-off between focused retrieval and contextual completeness. Smaller chunks can isolate relevant information while omitting necessary context, whereas larger chunks retain more context but may include irrelevant material and consume more of the language model's input budget.",
+    "bot_answer": "Chunk size involves a trade-off between focused retrieval and contextual completeness. Smaller chunks can isolate relevant information but omit context needed to interpret it, while larger chunks retain more context but may include irrelevant material and consume more of the language model's input budget.",
+    "contexts": [
+      "uide chunking. For example, a financial-report processing method starts new chunks at titles and preserves tables as complete units.\n\nChunk size involves a trade-off between focused retrieval and contextual completeness. Smaller chunks can isolate relevant information but omit context needed to interpret it. Larger chunks retain more context but may include irrelevant material and consume more of the language model's input budget. Overlap between adjacent chunks can help maintain continuity acro",
+      "adjacent chunks can help maintain continuity across boundaries. The effectiveness of a chunking strategy also depends on the document collection and the retrieval configuration.\n\n\n=== Hybrid search ===\nSometimes vector database searches (aka semantic search technique) can miss key facts needed to answer a user's question. One way to mitigate this is to do a traditional text search (aka full text search), combine those results to the text chunks linked to the retrieved vectors from the vector se"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "refused": false,
+    "latency_ms": 6220,
+    "input_tokens": 235,
+    "output_tokens": 51,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q2",
+    "question": "What are the two common types of pooling used in neural networks?",
+    "answerable": true,
+    "reference_answer": "The two common types of pooling in popular use are max pooling and average pooling. Max pooling uses the maximum value of each local cluster of neurons in the feature map.",
+    "bot_answer": "Based on the provided context, the two common types of pooling in popular use are max and average.",
+    "contexts": [
+      "s along with traditional convolutional layers. Pooling layers reduce the dimensions of data by combining the outputs of neuron clusters at one layer into a single neuron in the next layer. Local pooling combines small clusters, tiling sizes such as 2 × 2 are commonly used. Global pooling acts on all the neurons of the feature map. There are two common types of pooling in popular use: max and average. Max pooling uses the maximum value of each local cluster of neurons in the feature map, while av",
+      "layers can be replaced by depthwise separable convolutional layers, which are based on a depthwise convolution followed by a pointwise convolution. The depthwise convolution is a spatial convolution applied independently over each channel of the input tensor, while the pointwise convolution is a standard convolution restricted to the use of 1×1 kernels.\n\n\n=== Pooling layers ===\nConvolutional networks may include local and/or global pooling layers along with traditional convolutional layers. Poo"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All claims about the two common types of pooling are supported by the context.",
+    "refused": false,
+    "latency_ms": 5326,
+    "input_tokens": 243,
+    "output_tokens": 20,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q5",
+    "question": "What is the name of the method used for unconstrained smooth convex problems when ∇f is Lipschitz and f is not assumed to be strongly convex?",
+    "answerable": true,
+    "reference_answer": "For unconstrained smooth problems, the method is called the fast gradient method (FGM) or the accelerated gradient method (AGM).",
+    "bot_answer": "Based on the provided context, the method is called the fast gradient method (FGM) or the accelerated gradient method (AGM).",
+    "contexts": [
+      "vex problems and has been since further generalized. For unconstrained smooth problems, the method is called the fast gradient method (FGM) or the accelerated gradient method (AGM). Specifically, if the differentiable function f is convex and ∇f is Lipschitz, and it is not assumed that f is strongly convex, then the error in the objective value generated at each step k by the gradient descent method will be bounded by 𝒪(k−1). Using the Nesterov acceleration technique, the error decreases at 𝒪(k−",
+      "on f (for example, f convex and ∇f Lipschitz) and particular choices of η. Those include the sequence\nηn=|(𝐱n−𝐱n−1)⊤[∇f(𝐱n)−∇f(𝐱n−1)]|‖∇f(𝐱n)−∇f(𝐱n−1)‖2\nas in the Barzilai-Borwein method, or a sequence ηn satisfying the Wolfe conditions (which can be found by using line search). When the function f is convex, all local minima are also global minima, so in this case gradient descent can converge to the global solution.\nThis process is illustrated in the adjacent picture. Here, f is assumed to be"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "refused": false,
+    "latency_ms": 5601,
+    "input_tokens": 338,
+    "output_tokens": 27,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q7",
+    "question": "What is the purpose of downsampling and competitive inhibition in a neocognitron?",
+    "answerable": true,
+    "reference_answer": "They help to classify features and objects in visual scenes even when the objects are shifted.",
+    "bot_answer": "Based on the provided context, the purpose of downsampling and competitive inhibition is to help classify features and objects in visual scenes even when the objects are shifted.",
+    "contexts": [
+      "ooled from a somewhat larger patch and across different filters in a layer, and applies a saturating activation function. The patch weights are nonnegative and are not trainable in the original neocognitron. The downsampling and competitive inhibition help to classify features and objects in visual scenes even when the objects are shifted.\nSeveral supervised and unsupervised learning algorithms have been proposed over the decades to train the weights of a neocognitron. Today, however, the CNN ar",
+      "patch of the previous layer. A shared-weights receptive-field group (a \"plane\" in neocognitron terminology) is often called a filter, and a layer typically has several such filters.\n\"C-layer\": a downsampling layer that contain units whose receptive fields cover patches of previous convolutional layers. Such a unit typically computes a weighted average of the activations of the units in its patch, and applies inhibition (divisive normalization) pooled from a somewhat larger patch and across diff"
+    ],
+    "faithfulness": 1.0,
+    "reason": "The claim that downsampling and competitive inhibition help classify features and objects when shifted is directly supported by the context.",
+    "refused": false,
+    "latency_ms": 579,
+    "input_tokens": 253,
+    "output_tokens": 31,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q8",
+    "question": "What types of layers typically follow the convolutional layer in a convolutional neural network?",
+    "answerable": true,
+    "reference_answer": "Convolutional layers are followed by other layers such as pooling layers, fully connected layers, and normalization layers.",
+    "bot_answer": "Based on the provided context, the layers that follow include pooling layers, fully connected layers, and normalization layers.",
+    "contexts": [
+      "lution kernel slides along the input matrix for the layer, the convolution operation generates a feature map, which in turn contributes to the input of the next layer. This is followed by other layers such as pooling layers, fully connected layers, and normalization layers.\nHere it should be noted how close a convolutional neural network is to a matched filter.\n\n\n=== Convolutional layers ===\nIn a CNN, the input is a tensor with shape:\n(number of inputs) × (input height) × (input width) × (input",
+      "e a convolutional layer is connected to only a small region of the layer before it, called a receptive field. Distinct types of layers, both locally and completely connected, are stacked to form a CNN architecture.\nLocal connectivity: following the concept of receptive fields, CNNs exploit spatial locality by enforcing a local connectivity pattern between neurons of adjacent layers. The architecture thus ensures that the learned \"filters\" produce the strongest response to a spatially local input"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All mentioned layers are explicitly stated in the context.",
+    "refused": false,
+    "latency_ms": 5857,
+    "input_tokens": 255,
+    "output_tokens": 22,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q10",
+    "question": "What is benign overfitting?",
+    "answerable": true,
+    "reference_answer": "Benign overfitting is a phenomenon where a statistical model generalizes well to unseen data despite being fit perfectly on noisy training data, achieving perfect predictive accuracy on the training set.",
+    "bot_answer": "Benign overfitting describes the phenomenon of a statistical model that seems to generalize well to unseen data, even when it has been fit perfectly on noisy training data (i.e., obtains perfect predictive accuracy on the training set).",
+    "contexts": [
+      "ing.\n\n\n== Benign overfitting ==\nBenign overfitting describes the phenomenon of a statistical model that seems to generalize well to unseen data, even when it has been fit perfectly on noisy training data (i.e., obtains perfect predictive accuracy on the training set). The phenomenon is of particular interest in deep neural networks, but is studied from a theoretical perspective in the context of much simpler models, such as linear regression. In particular, it has been shown that overparameteriz",
+      "odel.\nEnsemble Methods: Ensemble methods combine multiple models to create a more accurate prediction. This can help reduce underfitting by allowing multiple models to work together to capture the underlying patterns in the data.\nFeature engineering: Feature engineering involves creating new model features from the existing ones that may be more relevant to the problem at hand. This can help improve the accuracy of the model and prevent underfitting.\n\n\n== Benign overfitting ==\nBenign overfitting"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All factual claims in the answer are directly supported by the context.",
+    "refused": false,
+    "latency_ms": 4839,
+    "input_tokens": 236,
+    "output_tokens": 44,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q11",
+    "question": "What is self-supervised learning?",
+    "answerable": true,
+    "reference_answer": "Self-supervised learning is a special type of unsupervised learning that involves training a model by generating the supervisory signal from the data itself.",
+    "bot_answer": "A special type of unsupervised learning called self-supervised learning involves training a model by generating the supervisory signal from the data itself.",
+    "contexts": [
+      "ference between clusters. Other methods are based on estimated density and graph connectivity.\nA special type of unsupervised learning called self-supervised learning involves training a model by generating the supervisory signal from the data itself.\n\n\n==== Dimensionality reduction ====\nDimensionality reduction is a process of reducing the number of random variables under consideration by obtaining a set of principal variables. In other words, it is a process of reducing the dimension of the fe",
+      "ta.\nSimilarity learning is an area of supervised machine learning closely related to regression and classification, but the goal is to learn from examples using a similarity function that measures how similar or related two objects are. It has applications in ranking, recommendation systems, visual identity tracking, face verification, and speaker verification.\n\n\n=== Unsupervised learning ===\n\nUnsupervised learning algorithms find structures in data that has not been labelled, classified or cate"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "refused": false,
+    "latency_ms": 4137,
+    "input_tokens": 223,
+    "output_tokens": 25,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q13",
+    "question": "What is the process of backpropagation essentially comprised of?",
+    "answerable": true,
+    "reference_answer": "Backpropagation consists essentially of evaluating a specific mathematical expression from right to left, or multiplying the previous expression for the derivative from left to right, while computing the gradient at each layer on the way. There is also an added step because the gradient of the weights involves an extra multiplication rather than just being a subexpression.",
+    "bot_answer": "Based on the provided context, backpropagation is an efficient application of the chain rule to neural networks. It computes the gradient of the loss with respect to the network weights for a single input-output example by propagating derivatives backward, one layer at a time, from the output layer to the input layer (specifically computing the gradient of each layer's weighted input from back to front), thereby avoiding duplicate calculations, redundant chain-rule calculations, and the computation of unnecessary intermediate values.",
+    "contexts": [
+      "In machine learning, backpropagation is a gradient computation method commonly used for training a neural network in computing parameter updates.\nIt is an efficient application of the chain rule to neural networks. Backpropagation efficiently computes the gradient of the loss with respect to the network weights for a single input–output example. It does this by propagating derivatives backward, one layer at a time, from the output layer to the input layer, thereby avoiding redundant chain-rule c",
+      "vary. Each individual component of the gradient, ∂C/∂wjkl, can be computed by the chain rule; but doing this separately for each weight is inefficient. Backpropagation efficiently computes the gradient by avoiding duplicate calculations and not computing unnecessary intermediate values, by computing the gradient of each layer – specifically the gradient of the weighted input of each layer, denoted by δl – from back to front.\nInformally, the key point is that since the only way a weight in Wl aff"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All factual claims in the answer are directly supported by the provided context.",
+    "refused": false,
+    "latency_ms": 649,
+    "input_tokens": 244,
+    "output_tokens": 95,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      true
+    ],
+    "context_precision": 1.0
+  },
+  {
+    "id": "q15",
+    "question": "What is one of the most popular alternatives to using gradient descent for solving linear equations?",
+    "answerable": true,
+    "reference_answer": "The conjugate gradient method is one of the most popular alternatives for solving linear equations.",
+    "bot_answer": "the conjugate gradient method",
+    "contexts": [
+      "it loop𝐫:=𝐫−η𝐀𝐫end repeat loopreturn 𝐱 as the result\nThe method is rarely used for solving linear equations, with the conjugate gradient method being one of the most popular alternatives. The number of gradient descent iterations is commonly proportional to the spectral condition number κ(𝐀) of the system matrix 𝐀 (the ratio of the maximum to minimum eigenvalues of 𝐀⊤𝐀), while the convergence of conjugate gradient method is typically determined by a square root of the condition number, i.e., is",
+      "a local minimum can be guaranteed. When the function f is convex, all local minima are also global minima, so in this case gradient descent can converge to the global solution.\n\n\n== Solution of a linear system ==\n\nGradient descent can be used to solve a system of linear equations\n\n𝐀𝐱−𝐛=0\nreformulated as a quadratic minimization problem.\nIf the system matrix 𝐀 is real symmetric and positive-definite, an objective function is defined as the quadratic function, with minimization of\n\nf(𝐱)=𝐱⊤𝐀𝐱−2𝐱⊤𝐛,"
+    ],
+    "faithfulness": 1.0,
+    "reason": "The mentioned method is supported by the context as a popular alternative.",
+    "refused": false,
+    "latency_ms": 1179,
+    "input_tokens": 282,
+    "output_tokens": 4,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      true
+    ],
+    "context_precision": 1.0
+  },
+  {
+    "id": "q16",
+    "question": "Under what condition is the magnitude of the inner product of two vectors maximized?",
+    "answerable": true,
+    "reference_answer": "The magnitude of the inner product of two vectors of any dimension is maximized when they are colinear.",
+    "bot_answer": "Based on the provided context, the magnitude of the inner product of two vectors of any dimension is maximized when they are colinear.",
+    "contexts": [
+      "inequality, i.e. the magnitude of the inner (dot) product of two vectors of any dimension is maximized when they are colinear. In the case of gradient descent, that would be when the vector of independent variable adjustments is proportional to the gradient vector of partial derivatives.\nThe gradient descent can take many iterations to compute a local minimum with a required accuracy, if the curvature in different directions is very different for the given function. For such functions, precondit",
+      "es that the amount by which we can be sure the function f is decreased depends on a trade off between the two terms in square brackets. The first term in square brackets measures the angle between the descent direction and the negative gradient. The second term measures how quickly the gradient changes along the descent direction.\nIn principle inequality (1) could be optimized over 𝐩n and ηn to choose an optimal step size and direction. The problem is that evaluating the second term in square br"
+    ],
+    "faithfulness": 1.0,
+    "reason": "The claim is directly supported by the first sentence of the context.",
+    "refused": false,
+    "latency_ms": 836,
+    "input_tokens": 253,
+    "output_tokens": 26,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q17",
+    "question": "What type of generative models eclipsed GANs in generative modeling starting in 2015?",
+    "answerable": true,
+    "reference_answer": "Diffusion models eclipsed GANs in generative modeling starting in 2015, with systems such as DALL·E 2 and Stable Diffusion emerging in 2022.",
+    "bot_answer": "Diffusion models",
+    "contexts": [
+      "t al. Here, the GAN generator is grown from small to large scale in a pyramidal fashion. Image generation by GAN reached popular success, and provoked discussions concerning deepfakes. Diffusion models (2015) eclipsed GANs in generative modeling thereafter, with systems such as DALL·E 2 (2022) and Stable Diffusion (2022).\nIn 2014, the state of the art was training \"[a] very deep neural network\" with 20 to 30 layers. Stacking too many layers led to a steep reduction in training accuracy, known as",
+      "learning\".\nRadial basis function and wavelet networks were introduced in 2013. These can be shown to offer best approximation properties and have been applied in nonlinear system identification and classification applications.\nGenerative adversarial networks (GANs) (Ian Goodfellow et al., 2014) became state of the art in generative modeling from 2014–2018. GAN was originally published in 1991 by Schmidhuber, who called it \"artificial curiosity\": two neural networks contest with each other in the"
+    ],
+    "faithfulness": 1.0,
+    "reason": "The answer identifies diffusion models, which are mentioned in the context as eclipsing GANs.",
+    "refused": false,
+    "latency_ms": 378,
+    "input_tokens": 302,
+    "output_tokens": 2,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q18",
+    "question": "How does Retrieval-Augmented Generation (RAG) improve large language model performance?",
+    "answerable": true,
+    "reference_answer": "RAG blends the LLM process with a web search or document look-up process to help the model stick to the facts. This method reduces AI hallucinations, such as chatbots describing nonexistent policies or recommending fake legal cases.",
+    "bot_answer": "Based on the provided context, Retrieval-Augmented Generation (RAG) improves large language models by incorporating information retrieval before generating responses, allowing them to refer to a specified set of documents that supplement their pre-existing training data. This enables LLMs to use non-public, domain-specific, or updated information (such as internal company data or authoritative sources) that is not available in their original training data.",
+    "contexts": [
+      "Retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources. With RAG, LLMs first refer to a specified set of documents, then respond to user queries. These documents supplement information from the LLM's pre-existing training data. This allows LLMs to use non-public, domain-specific or updated information that is not available in the LLM's original training data. For example, this enables LL",
+      "iginal training data. For example, this enables LLM-based chatbots to access internal company data or generate responses based on authoritative sources. The technique was first proposed in 2020 and has since become a widely adopted approach in modern AI systems.\nRAG improves LLMs by incorporating information retrieval before generating responses. Unlike LLMs that solely rely on their static training data, RAG pulls relevant text from databases, uploaded documents, or web sources. According to Ar"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All factual claims in the answer are directly supported by the provided context.",
+    "refused": false,
+    "latency_ms": 942,
+    "input_tokens": 263,
+    "output_tokens": 83,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      true
+    ],
+    "context_precision": 1.0
+  },
+  {
+    "id": "q19",
+    "question": "What must be cached for use during the backwards pass in backpropagation?",
+    "answerable": true,
+    "reference_answer": "The activation of each hidden layer and the derivatives evaluated at zl must be cached for use during the backwards pass.",
+    "bot_answer": "Based on the provided context, the activation $a^l$ as well as the derivatives $(f^l)'$ (evaluated at $z^l$) must be cached for use during the backwards pass.",
+    "contexts": [
+      "ch hidden layer as zl and the output of hidden layer l as the activation al. For backpropagation, the activation al as well as the derivatives (fl)′ (evaluated at zl) must be cached for use during the backwards pass.\nThe derivative of the loss in terms of the inputs is given by the chain rule; note that each term is a total derivative, evaluated at the value of the network (at each node) on the input x:\n\ndCdaL⋅daLdzL⋅dzLdaL−1⋅daL−1dzL−1⋅dzL−1daL−2⋅…⋅da1dz1⋅∂z1∂x,\nwhere daLdzL is a diagonal matri",
+      "put layer, thereby avoiding redundant chain-rule calculations.\nStrictly speaking, the term backpropagation refers only to an algorithm for efficiently computing the gradient, not how the gradient is used, but the term is often used loosely to refer to the entire learning algorithm. This includes changing model parameters in the negative direction of the gradient, such as by stochastic gradient descent, or as an intermediate step in a more complicated optimizer, such as Adaptive Moment Estimation"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All factual claims in the answer are directly supported by the context.",
+    "refused": false,
+    "latency_ms": 993,
+    "input_tokens": 299,
+    "output_tokens": 42,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q20",
+    "question": "Why does a model that uses the date and time of purchase to predict other attributes fail to generalize to new data?",
+    "answerable": true,
+    "reference_answer": "Such a model fails to generalize because those past times will never occur again.",
+    "bot_answer": "Based on the provided context, the model fails to generalize to new data because those past times will never occur again.",
+    "contexts": [
+      "ple, consider a database of retail purchases that includes the item bought, the purchaser, and the date and time of purchase. It's easy to construct a model that will fit the training set perfectly by using the date and time of purchase to predict the other attributes, but this model will not generalize at all to new data because those past times will never occur again.\nGenerally, a learning algorithm is said to overfit relative to a simpler one if it is more accurate in fitting known data (hind",
+      "specially likely in cases where learning was performed too long or where training examples are rare, causing the learner to adjust to very specific random features of the training data that have no causal relation to the target function. In this process of overfitting, the performance on the training examples still increases while the performance on unseen data becomes worse. Thus, early stopping has been suggested as a solution.\nAs a simple example, consider a database of retail purchases that"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "refused": false,
+    "latency_ms": 4343,
+    "input_tokens": 257,
+    "output_tokens": 23,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q21",
+    "question": "What are the consequences of choosing a step size that is either too small or too large in this context?",
+    "answerable": true,
+    "reference_answer": "A step size that is too small would slow convergence, while a step size that is too large would lead to overshoot and divergence.",
+    "bot_answer": "Based on the provided context, choosing a step size that is too small would slow convergence, while choosing a step size that is too large would lead to overshoot and divergence.",
+    "contexts": [
+      "at point. The instrument used to measure steepness is differentiation. The direction they choose to travel in aligns with the gradient of the function at that point. The amount of time they travel before taking another measurement is the step size.\n\n\n=== Choosing the step size and descent direction ===\nSince using a step size η that is too small would slow convergence, and a η too large would lead to overshoot and divergence, finding a good setting of η is an important practical problem. Philip",
+      "ize their use of the instrument if they want to get down the mountain before sunset. The difficulty then is choosing the frequency at which they should measure the steepness of the hill so as not to go off track.\nIn this analogy, the people represent the algorithm, and the path taken down the mountain represents the sequence of parameter settings that the algorithm will explore. The steepness of the hill represents the slope of the function at that point. The instrument used to measure steepness"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All factual claims in the answer are directly supported by the context.",
+    "refused": false,
+    "latency_ms": 6032,
+    "input_tokens": 258,
+    "output_tokens": 34,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q22",
+    "question": "Why do RAG systems sometimes produce misleading responses that merge outdated and updated information?",
+    "answerable": true,
+    "reference_answer": "According to the MIT Technology Review, these issues occur because RAG systems may misinterpret the data they retrieve.",
+    "bot_answer": "Based on the provided context, RAG systems sometimes produce misleading responses that merge outdated and updated information because the model may combine details from multiple sources when faced with conflicting information or due to knowledge limitations where they misinterpret the data they retrieve.",
+    "contexts": [
+      "knowledge limitations.\n\n\n=== RAG poisoning ===\nRAG systems may retrieve factually correct but misleading sources, leading to errors in interpretation. In some cases, an LLM may extract statements from a source without considering its context, resulting in an incorrect conclusion. Additionally, when faced with conflicting information, RAG models may struggle to determine which source is accurate. The worst case outcome of this limitation is that the model may combine details from multiple sources",
+      "he model may combine details from multiple sources producing responses that merge outdated and updated information in a misleading manner. According to the MIT Technology Review, these issues occur because RAG systems may misinterpret the data they retrieve. A 2026 study found that models were more easily misled by supplied wrong answers matching mistakes they would normally make, and often accepted answers they could recognize as wrong.\nOn September 2025, Israel paid Clock Tower X $6 million in"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "refused": false,
+    "latency_ms": 2031,
+    "input_tokens": 246,
+    "output_tokens": 47,
+    "error": null,
+    "chunk_relevance": [
+      false,
+      true
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q23",
+    "question": "What are the central applications of unsupervised machine learning?",
+    "answerable": true,
+    "reference_answer": "The central applications of unsupervised machine learning include clustering, dimensionality reduction, and density estimation.",
+    "bot_answer": "Based on the provided context, the central applications of unsupervised machine learning include clustering, dimensionality reduction, and density estimation.",
+    "contexts": [
+      "ata that has not been labelled, classified or categorised. Instead of responding to feedback, unsupervised learning algorithms identify commonalities in the data and react based on the presence or absence of such commonalities in each new piece of data. Central applications of unsupervised machine learning include clustering, dimensionality reduction, and density estimation.\nCluster analysis is the assignment of a set of observations into subsets (called clusters) so that observations within the",
+      "ta.\nSimilarity learning is an area of supervised machine learning closely related to regression and classification, but the goal is to learn from examples using a similarity function that measures how similar or related two objects are. It has applications in ranking, recommendation systems, visual identity tracking, face verification, and speaker verification.\n\n\n=== Unsupervised learning ===\n\nUnsupervised learning algorithms find structures in data that has not been labelled, classified or cate"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "refused": false,
+    "latency_ms": 4515,
+    "input_tokens": 224,
+    "output_tokens": 23,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q24",
+    "question": "In the steepest descent method applied to solving Ax = b where A is symmetric positive-definite, what is the relationship between the residual vectors across iterations?",
+    "answerable": true,
+    "reference_answer": "The residual vectors r_k = b - A x_k are orthogonal across iterations, meaning their inner product across consecutive steps is zero.",
+    "bot_answer": "the residual vectors are orthogonal across iterations ($\\langle\\mathbf{r}_{k+1},\\mathbf{r}_k\\rangle=0$).",
+    "contexts": [
+      "y a square root of the condition number, i.e., is much faster. Both methods can benefit from preconditioning, where gradient descent may require less assumptions on the preconditioner.\n\n\n=== Geometric behavior and residual orthogonality ===\nIn steepest descent applied to solving 𝐀𝐱=𝐛, where 𝐀 is symmetric positive-definite, the residual vectors 𝐫k=𝐛−𝐀𝐱k are orthogonal across iterations:\n\n⟨𝐫k+1,𝐫k⟩=0.\nBecause each step is taken in the steepest direction, steepest-descent steps alternate between d",
+      "ection, steepest-descent steps alternate between directions aligned with the extreme axes of the elongated level sets.  When κ(𝐀) is large, this produces a characteristic zig–zag path. The poor conditioning of 𝐀 is the primary cause of the slow convergence, and orthogonality of successive residuals reinforces this alternation.\nAs shown in the image on the right, steepest descent converges slowly due to the high condition number of 𝐀, and the orthogonality of residuals forces each new direction t"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "refused": false,
+    "latency_ms": 1005,
+    "input_tokens": 288,
+    "output_tokens": 28,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q25",
+    "question": "What is the simplest kind of feedforward neural network (FNN)?",
+    "answerable": true,
+    "reference_answer": "The simplest kind of feedforward neural network (FNN) is a linear network, which consists of a single layer.",
+    "bot_answer": "I don't know based on the provided documents.",
+    "contexts": [
+      "convolutional, meaning each neuron in one layer is connected to a subset of neurons in the previous layer, such as those representing one section of an image.\nIn most neural networks, the outputs of the neurons in one layer are connected only to neurons in the immediately  following layer (directed acyclic graph), meaning information only flows forward from one layer to the next. These are known as feedforward networks. In contrast, networks that allow connections between neurons in the same or",
+      "e correct output for a particular training example. Consider a simple neural network with two input units, one output unit and no hidden units, and in which each neuron uses a linear output (unlike most work on neural networks, in which mapping from inputs to outputs is non-linear) that is the weighted sum of its input. \nInitially, before training, the weights will be set randomly. Then the neuron learns from training examples, which in this case consist of a set of tuples (x1,x2,t) where x1 and"
+    ],
+    "faithfulness": 1.0,
+    "reason": "The answer correctly states that it does not know based on the provided text.",
+    "refused": true,
+    "latency_ms": 627,
+    "input_tokens": 264,
+    "output_tokens": 11,
+    "error": null,
+    "chunk_relevance": [
+      false,
+      true
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q26",
+    "question": "How do ensemble methods help reduce underfitting?",
+    "answerable": true,
+    "reference_answer": "Ensemble methods combine multiple models to work together, which helps capture the underlying patterns in the data and creates a more accurate prediction.",
+    "bot_answer": "Ensemble methods help reduce underfitting by combining multiple models to work together to capture the underlying patterns in the data.",
+    "contexts": [
+      "odel.\nEnsemble Methods: Ensemble methods combine multiple models to create a more accurate prediction. This can help reduce underfitting by allowing multiple models to work together to capture the underlying patterns in the data.\nFeature engineering: Feature engineering involves creating new model features from the existing ones that may be more relevant to the problem at hand. This can help improve the accuracy of the model and prevent underfitting.\n\n\n== Benign overfitting ==\nBenign overfitting",
+      "amount of training data: If the model is underfitting due to a lack of data, increasing the amount of training data may help. This will allow the model to better capture the underlying patterns in the data.\nRegularization: Regularization is a technique used to prevent overfitting by adding a penalty term to the loss function that discourages large parameter values. It can also be used to prevent underfitting by controlling the complexity of the model.\nEnsemble Methods: Ensemble methods combine m"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "refused": false,
+    "latency_ms": 3934,
+    "input_tokens": 242,
+    "output_tokens": 23,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q27",
+    "question": "When did the academic and research usage of BERT begin to decline?",
+    "answerable": true,
+    "reference_answer": "Academic and research usage of BERT began to decline in 2023. This followed rapid improvements in the abilities of decoder-only models, such as GPT, to solve tasks via prompting.",
+    "bot_answer": "Based on the provided context, the academic and research usage of BERT began to decline in 2023.",
+    "contexts": [
+      "encoder and decoder blocks, BERT is an encoder-only model. Academic and research usage of BERT began to decline in 2023, following rapid improvements in the abilities of decoder-only models (such as GPT) to solve tasks via prompting.\nAlthough decoder-only GPT-1 was introduced in 2018, it was GPT-2 in 2019 that caught widespread attention because OpenAI claimed to have initially deemed it too powerful to release publicly, out of fear of malicious use. GPT-3 in 2020 went a step further and as of 2",
+      "ed the invention of transformers. \nAt the 2017 NeurIPS conference, Google researchers introduced the transformer architecture in their landmark paper \"Attention Is All You Need\". This paper's goal was to improve upon 2014 seq2seq technology, and was based mainly on the attention mechanism developed by Bahdanau et al. in 2014. The following year in 2018, BERT was introduced and quickly became \"ubiquitous\". Though the original transformer has both encoder and decoder blocks, BERT is an encoder-onl"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "refused": false,
+    "latency_ms": 5054,
+    "input_tokens": 297,
+    "output_tokens": 23,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      false
+    ],
+    "context_precision": 0.5
+  },
+  {
+    "id": "q28",
+    "question": "What is the typical loss function used for regression in neural networks?",
+    "answerable": true,
+    "reference_answer": "For regression, the loss function or cost function is usually squared error loss (SEL).",
+    "bot_answer": "Based on the provided documents, the squared error can be used as a loss function for regression analysis problems.",
+    "contexts": [
+      "s problems the squared error can be used as a loss function, for classification the categorical cross-entropy can be used.\nAs an example consider a regression problem using the square error as a loss:\n\nL(t,y)=(t−y)2=E,\nwhere E is the discrepancy or error.\n\nConsider the network on a single training case: (1,1,0). Thus, the input x1 and x2 are 1 and 1 respectively and the correct output, t is 0. Now if the relation is plotted between the network's output y on the horizontal axis and the error E on",
+      "consist of a set of tuples (x1,x2,t) where x1 and x2 are the inputs to the network and t is the correct output (the output the network should produce given those inputs, when it has been trained). The initial network, given x1 and x2, will compute an output y that likely differs from t (given random weights). A loss function L(t,y) is used for measuring the discrepancy between the target output t and the computed output y. For regression analysis problems the squared error can be used as a loss"
+    ],
+    "faithfulness": 1.0,
+    "reason": "All claims in the answer are directly supported by the context.",
+    "refused": false,
+    "latency_ms": 5571,
+    "input_tokens": 303,
+    "output_tokens": 21,
+    "error": null,
+    "chunk_relevance": [
+      true,
+      true
+    ],
+    "context_precision": 1.0
+  },
+  {
+    "id": "q29",
+    "question": "Who won the 2018 football World Cup?",
+    "answerable": false,
+    "reference_answer": "I don't know based on the provided documents.",
+    "bot_answer": "I don't know based on the provided documents.",
+    "contexts": [
+      "two neural networks contest with each other in the form of a zero-sum game, where one network's gain is the other network's loss. The first network is a generative model that models a probability distribution over output patterns. The second network learns by gradient descent to predict the reactions of the environment to these patterns. Excellent image quality was achieved by Nvidia's StyleGAN (2018) based on the Progressive GAN by Tero Karras et al. Here, the GAN generator is grown from small",
+      "dhuber achieved for the first time superhuman performance in a visual pattern recognition contest, outperforming traditional methods by a factor of 3. It then won more contests. They also showed how max-pooling CNNs on GPU improved performance.\nIn October 2012, AlexNet by Alex Krizhevsky, Ilya Sutskever, and Hinton won the large-scale ImageNet competition by a significant margin over shallow machine learning methods. Further incremental improvements included the VGG-16 network by Karen Simonyan"
+    ],
+    "faithfulness": 1.0,
+    "reason": "The answer correctly states that it does not know based on the provided documents.",
+    "refused": true,
+    "latency_ms": 806,
+    "input_tokens": 267,
+    "output_tokens": 11,
+    "error": null
+  },
+  {
+    "id": "q30",
+    "question": "What is the capital of Australia?",
+    "answerable": false,
+    "reference_answer": "I don't know based on the provided documents.",
+    "bot_answer": "I don't know based on the provided documents.",
+    "contexts": [
+      "ort was given on using teaching strategies so that an artificial neural network learns to recognise 40 characters (26 letters, 10 digits, and 4 special symbols) from a computer terminal.\nTom M. Mitchell provided a widely quoted, more formal definition of the algorithms studied in the machine learning field: \"A computer program is said to learn from experience E with respect to some class of tasks T and performance measure P if its performance at tasks in T, as measured by P,  improves with exper",
+      "ssociated with new inputs. An optimal function allows the algorithm to correctly determine the output for inputs that were not a part of the training data. An algorithm that improves the accuracy of its outputs or predictions over time is said to have learned to perform that task.\nTypes of supervised-learning algorithms include active learning, classification and regression. Classification algorithms are used when the outputs are restricted to a limited set of values, while regression algorithms"
+    ],
+    "faithfulness": 1.0,
+    "reason": "The answer correctly states that it does not know based on the context.",
+    "refused": true,
+    "latency_ms": 796,
+    "input_tokens": 245,
+    "output_tokens": 11,
+    "error": null
+  },
+  {
+    "id": "q31",
+    "question": "How do I bake sourdough bread?",
+    "answerable": false,
+    "reference_answer": "I don't know based on the provided documents.",
+    "bot_answer": "I don't know based on the provided documents.",
+    "contexts": [
+      "lly breaks down the thought process before arriving at an answer. The LLM mimics these examples and also tries to spend some time generating intermediate steps before providing the final answer. This",
+      "art on the type of indexing used.\nThe model feeds this relevant retrieved information into the LLM via prompt engineering of the user's original query. Newer implementations (as of 2023) can also incorporate specific augmentation modules with abilities such as expanding queries into multiple domains and using memory and self-improvement to learn from previous retrievals.\nFinally, the LLM can generate output based on both the query and the retrieved documents. Some models incorporate extra steps"
+    ],
+    "faithfulness": 1.0,
+    "reason": "The answer correctly states it does not know based on the context.",
+    "refused": true,
+    "latency_ms": 3057,
+    "input_tokens": 182,
+    "output_tokens": 11,
+    "error": null
+  },
+  {
+    "id": "q32",
+    "question": "What is the boiling point of ethanol?",
+    "answerable": false,
+    "reference_answer": "I don't know based on the provided documents.",
+    "bot_answer": "I don't know based on the provided documents.",
+    "contexts": [
+      "η are known.\nFor example, for real symmetric and positive-definite matrix 𝐀, a simple algorithm can be as follows,\n\nrepeat in the loop:𝐫:=𝐛−𝐀𝐱η:=𝐫⊤𝐫/𝐫⊤𝐀𝐫𝐱:=𝐱+η𝐫if 𝐫⊤𝐫 is sufficiently small, then exit loopend repeat loopreturn 𝐱 as the result\nTo avoid multiplying by 𝐀 twice per iteration,\nwe note that 𝐱:=𝐱+η𝐫 implies 𝐫:=𝐫−η𝐀𝐫, which gives the traditional algorithm,\n\n𝐫:=𝐛−𝐀𝐱repeat in the loop:η:=𝐫⊤𝐫/𝐫⊤𝐀𝐫𝐱:=𝐱+η𝐫if 𝐫⊤𝐫 is sufficiently small, then exit loop𝐫:=𝐫−η𝐀𝐫end repeat loopreturn 𝐱 as the resu",
+      "at point. The instrument used to measure steepness is differentiation. The direction they choose to travel in aligns with the gradient of the function at that point. The amount of time they travel before taking another measurement is the step size.\n\n\n=== Choosing the step size and descent direction ===\nSince using a step size η that is too small would slow convergence, and a η too large would lead to overshoot and divergence, finding a good setting of η is an important practical problem. Philip"
+    ],
+    "faithfulness": 1.0,
+    "reason": "The answer correctly states it does not know the specific information requested, and the context lacks the answer.",
+    "refused": true,
+    "latency_ms": 725,
+    "input_tokens": 320,
+    "output_tokens": 11,
+    "error": null
+  },
+  {
+    "id": "q33",
+    "question": "Who wrote the novel Pride and Prejudice?",
+    "answerable": false,
+    "reference_answer": "I don't know based on the provided documents.",
+    "bot_answer": "I don't know based on the provided documents.",
+    "contexts": [
+      "imizes that function; the procedure is then known as gradient ascent.\nGradient descent should not be confused with local search algorithms, although both are iterative methods for optimization.\nGradient descent is particularly useful in machine learning and artificial intelligence for minimizing the cost or loss function. \nGradient descent is generally attributed to Augustin-Louis Cauchy, who first suggested it in 1847. Jacques Hadamard independently proposed a similar method in 1907. Its conver",
+      "ok Faith in the New Millennium: The Future of Religion and American Politics. The LLM did not \"know\" or \"understand\" the context of the title, generating a false statement.\nLLMs with RAG are programmed to prioritize new information. This technique has been called \"prompt stuffing.\" Without prompt stuffing, the LLM's input is generated by a user; with prompt stuffing, additional relevant context is added to this input to guide the model's response. This approach provides the LLM with key informat"
+    ],
+    "faithfulness": 1.0,
+    "reason": "The answer correctly states it does not know based on the context.",
+    "refused": true,
+    "latency_ms": 849,
+    "input_tokens": 252,
+    "output_tokens": 11,
+    "error": null
+  }
+]
